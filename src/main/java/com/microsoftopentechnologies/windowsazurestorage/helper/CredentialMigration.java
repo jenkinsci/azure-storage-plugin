@@ -34,6 +34,8 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 /**
+ * Migrates storage accounts from the old plugin configuration to Jenkins credentials.
+ *
  * @author arroyc
  */
 public final class CredentialMigration {

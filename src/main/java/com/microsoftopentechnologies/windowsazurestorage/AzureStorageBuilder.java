@@ -168,6 +168,8 @@ public class AzureStorageBuilder extends Builder implements SimpleBuildStep {
     }
 
     /**
+     * Returns the storage account name.
+     *
      * @deprecated use {@link #getStorageAccName(Item)}
      */
     @Deprecated
@@ -238,6 +240,8 @@ public class AzureStorageBuilder extends Builder implements SimpleBuildStep {
     }
 
     /**
+     * Downloads the configured artifacts from Azure storage into the workspace.
+     *
      * @param run       environment of build
      * @param workspace filepath
      * @param launcher  env var for remote builds
