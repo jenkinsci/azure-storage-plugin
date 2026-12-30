@@ -347,6 +347,8 @@ public class WAStoragePublisher extends Recorder implements SimpleBuildStep {
     }
 
     /**
+     * Returns the storage account name.
+     *
      * @deprecated Use {@link #getStorageAccName(Item)}.
      */
     @Deprecated

@@ -37,6 +37,8 @@ import java.util.Collections;
 import java.util.List;
 
 /**
+ * Credentials for an Azure storage account.
+ *
  * @author arroyc
  */
 public class AzureStorageAccount extends BaseStandardCredentials {
@@ -173,6 +175,8 @@ public class AzureStorageAccount extends BaseStandardCredentials {
     }
 
     /**
+     * Looks up the storage account credential with the given ID.
+     *
      * @deprecated Use {@link #getStorageAccountCredential(Item, String)}.
      */
     @Deprecated
@@ -181,6 +185,8 @@ public class AzureStorageAccount extends BaseStandardCredentials {
     }
 
     /**
+     * Looks up the storage account credential by credentials ID or storage account name.
+     *
      * @deprecated Use {@link #getStorageAccountCredential(Item, String)}.
      */
     @Deprecated

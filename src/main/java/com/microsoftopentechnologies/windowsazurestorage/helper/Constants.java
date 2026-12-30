@@ -6,6 +6,8 @@
 package com.microsoftopentechnologies.windowsazurestorage.helper;
 
 /**
+ * Constants used by the plugin.
+ *
  * @author arroyc
  */
 public final class Constants {
@@ -29,12 +31,16 @@ public final class Constants {
     public static final String VAL_SHARE_NAME = "^[a-z0-9]((-(?=[a-z\\d]))|[a-z0-9]){2,62}$";
 
     /**
+     * Name of the root container.
+     *
      * @see <a href="https://docs.microsoft.com/en-us/rest/api/storageservices/working-with-the-root-container">
      *     Working with the Root Container</a>
      */
     public static final String ROOT_CONTAINER = "$root";
 
     /**
+     * Name of the container for static website hosting.
+     *
      * @see <a href="https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-static-website">
      *     Working with the static website hosting Web Container</a>
      */
